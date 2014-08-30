@@ -83,7 +83,7 @@
             </td>
         </tr>
         <tr>
-            <td><img src="http://i.imgur.com/y5uKbBC.png"></img></td>
+            <td><img src="https://i.imgur.com/y5uKbBC.png"></img></td>
             <td>Datafilehost</td>
             <td><a href="http://www1.datafilehost.com/d/cdd071cb">http://www1.datafilehost.com/d/cdd071cb</a>
             </td>
@@ -341,7 +341,7 @@
             </td>
         </tr>
         <tr>
-            <td><img src="http://i.imgur.com/FLJWebZ.png"></td>
+            <td><img src="https://i.imgur.com/FLJWebZ.png"></td>
             <td>Unlimitzone</td>
             <td><a href="http://unlimitzone.com/xa72b5hp0bbc/BigBuckBunny_320x180.mp4.html">http://unlimitzone.com/xa72b5hp0bbc/BigBuckBunn...</a>
             </td>
@@ -350,7 +350,7 @@
             </td>
         </tr>
         <tr>
-            <td><img src="http://i.imgur.com/nf0jqv9.png"></td>
+            <td><img src="https://i.imgur.com/nf0jqv9.png"></td>
             <td>Uploading</td>
             <td><a href="http://uploading.com/m7f36f67/BigBuckBunny_320x180-mp4">http://uploading.com/m7f36f67/BigBuckBunny_320x...</a>
             </td>
