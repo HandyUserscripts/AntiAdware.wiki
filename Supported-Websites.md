@@ -130,6 +130,15 @@
             </td>
         </tr>
         <tr>
+            <td><img src="https://i.imgur.com/ZeiBRrt.png"></td>
+            <td>Filehippo</td>
+            <td><a href="http://www.filehippo.com/download_free_download_manager">http://www.filehippo.com/download_free_download_manager</a>
+            </td>
+            <td>
+                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
+            </td>
+        </tr>
+        <tr>
             <td><img src="https://i.imgur.com/hP03uvp.png"></td>
             <td>Fileom</td>
             <td><a href="http://fileom.com/p76p345ia02j/BigBuckBunny_320x180.mp4.html
