@@ -303,6 +303,15 @@
             </td>
         </tr>
         <tr>
+            <td><img src="https://i.imgur.com/onpVg02.png"></td>
+            <td>Shared</td>
+            <td><a href="http://shared.com/wcbcdumvvt">http://shared.com/wcbcdumvvt</a>
+            </td>
+            <td>
+                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
+            </td>
+        </tr>
+        <tr>
             <td><img src="https://i.imgur.com/zVF1jat.png"></td>
             <td>Softonic</td>
             <td><a href="http://vlc-media-player.en.softonic.com/download">http://vlc-media-player.en.softonic.com/download</a>
