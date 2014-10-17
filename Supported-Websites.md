@@ -254,7 +254,7 @@
             <td><a href="http://mp3juices.com/search/music">http://mp3juices.com/search/music</a>
             </td>
             <td>
-                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
+                <img src="https://i.imgur.com/Ey6MaJC.png" height="24" width="24">
             </td>
         </tr>
         <tr>
