@@ -73,6 +73,15 @@
                 <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
             </td>
         </tr>
+ <tr>
+            <td><img src="https://i.imgur.com/PAYfKmH.png"></td>
+            <td>ClickNUpload</td>
+            <td>
+            </td>
+            <td>
+                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
+            </td>
+        </tr>
         <tr>
             <td><img src="https://i.imgur.com/ezguqmD.png"</td>
             <td>Coolrom</td>
@@ -98,6 +107,15 @@
             </td>
             <td>
                 <img src="https://i.imgur.com/Ey6MaJC.png" height="24" width="24">
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://i.imgur.com/Eh6QnwZ.png"></td>
+            <td>DevHost</td>
+            <td>
+            </td>
+            <td>
+                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
             </td>
         </tr>
         <tr>
@@ -222,6 +240,15 @@
             </td>
         </tr>
         <tr>
+            <td><img src="https://i.imgur.com/AH8D75T.png"></td>
+            <td>Media1Fire</td>
+            <td>
+            </td>
+            <td>
+                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
+            </td>
+        </tr>
+        <tr>
             <td><img src="https://i.imgur.com/Eh6QnwZ.png"></td>
             <td>Megafiles</td>
             <td>
@@ -255,6 +282,15 @@
             </td>
             <td>
                 <img src="https://i.imgur.com/Ey6MaJC.png" height="24" width="24">
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://i.imgur.com/6I9TKeB.png"></td>
+            <td>Mp3OLimp</td>
+            <td>
+            </td>
+            <td>
+                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
             </td>
         </tr>
         <tr>
@@ -315,6 +351,15 @@
             <td><img src="https://i.imgur.com/onpVg02.png"></td>
             <td>Shared</td>
             <td><a href="http://shared.com/wcbcdumvvt">http://shared.com/wcbcdumvvt</a>
+            </td>
+            <td>
+                <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
+            </td>
+        </tr>
+        <tr>
+            <td><img src="https://i.imgur.com/YcCYuvK.png"></td>
+            <td>SoftM8</td>
+            <td>
             </td>
             <td>
                 <img src="https://i.imgur.com/GZcJ2wq.png" height="24" width="24">
